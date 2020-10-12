@@ -1,6 +1,6 @@
 1. Create a new issue on Zenhub board
 
-![](https://share.getcloudapp.com/llu221gw)
+![Image 2020-10-12 at 2.16.18 PM.png](https://share.getcloudapp.com/llu221gw)
 1. On local, create a new git branch for that issue (branch name should follow this {issue_number}/{branch_name})
 1. Publish that branch and Check if the issue card is moved to In Progress column
 1. Create a new PR (base: develop, compare: new_branch) and merge it in develop branch
