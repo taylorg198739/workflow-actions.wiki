@@ -9,6 +9,7 @@ You can find those variables here.
 ![](https://image.prntscr.com/image/LxqfRnV_Rsy-J9xtTFOD5g.png)
 
 - For Zenhub api token, you can create a new one here.
+
 https://app.zenhub.com/dashboard/tokens
 
 - For pipeline Ids, please go to zenhub board and check the WS data when moving a card from one column to another.
@@ -27,4 +28,4 @@ For details of Creating a JavaScript action, please see this document.
 
 https://docs.github.com/en/free-pro-team@latest/actions/creating-actions/creating-a-javascript-action
 
-3. Test out your actions in a workflow by following steps in [Testing Instructions document](https://github.com/taylorg198739/workflow-actions/wiki/Testing-Instructions)
+**3. Test out your actions in a workflow by following steps in [Testing Instructions document](https://github.com/taylorg198739/workflow-actions/wiki/Testing-Instructions)**
